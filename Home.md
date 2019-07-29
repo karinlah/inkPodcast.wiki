@@ -1,7 +1,6 @@
-Welcome to the inkPodcast wiki!
+Welcome to the **inkPodcast** wiki!
 
-mongodb - https://www.mongodb.com/
-flask - https://flask.palletsprojects.com/en/1.0.x/
+inkPodcast knowlage base :) <br>
 
-
-
+### mongodb - https://www.mongodb.com/ <br>
+### flask - https://flask.palletsprojects.com/en/1.0.x/
